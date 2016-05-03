@@ -1,21 +1,21 @@
 *Home*
 - [x] Partner Logos
-- [ ] Footer
+- [x ] Footer
 - [ ] Hero img fade in
 - [ ] Hero img paralax
 - [ ] Services (retina)
 - [ ] Twitter feed (proper)
-- [ ] Twitter feed (icons)
-- [ ] UPEI logo - retinal
+- [x] Twitter feed (icons)
+- [ ] UPEI logo - retina
 
 *Responsive*
 - [ ] Hamburger menu
 - [ ] Other tightning
 
 *Templates*
-- [ ] List
+- [x] List
 - [ ] Head list
-- [ ] Project (grid)
+- [x] Project (grid)
 - [ ] Board (columns)
 - [ ] Special, 2-column, form
 - [ ] Table (publications)
