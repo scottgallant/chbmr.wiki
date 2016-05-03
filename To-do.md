@@ -1,5 +1,5 @@
 *Home*
-- [ ] Partner Logos
+- [x] Partner Logos
 - [ ] Footer
 - [ ] Hero img fade in
 - [ ] Hero img paralax
