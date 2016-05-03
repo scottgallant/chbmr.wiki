@@ -18,6 +18,8 @@
 - [ ] Project (grid)
 - [ ] Board (columns)
 - [ ] Special, 2-column, form
+- [ ] Table (publications)
+- [ ] Contact
 
 *Other*
 - [ ] Pagination
