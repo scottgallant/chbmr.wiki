@@ -1,6 +1,6 @@
 *Home*
 - [x] Partner Logos
-- [x ] Footer
+- [x] Footer
 - [ ] Hero img fade in
 - [ ] Hero img paralax
 - [ ] Services (retina)
