@@ -6,7 +6,7 @@
 - [ ] Services (retina)
 - [ ] Twitter feed (proper)
 - [ ] Twitter feed (icons)
-- [ ] UPEI logo - retina
+- [x] UPEI logo - retina
 - [ ] feature - make it editable
 
 *Responsive*
