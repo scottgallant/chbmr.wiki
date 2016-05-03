@@ -5,7 +5,7 @@
 - [ ] Hero img paralax
 - [ ] Services (retina)
 - [ ] Twitter feed (proper)
-- [x] Twitter feed (icons)
+- [ ] Twitter feed (icons)
 - [ ] UPEI logo - retina
 
 *Responsive*
@@ -15,7 +15,7 @@
 *Templates*
 - [x] List
 - [ ] Head list
-- [x] Project (grid)
+- [ ] Project (grid)
 - [ ] Board (columns)
 - [ ] Special, 2-column, form
 - [ ] Table (publications)
