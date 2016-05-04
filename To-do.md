@@ -15,7 +15,7 @@
 
 *Templates*
 - [x] List
-- [ ] Head list
+- [x] Head list
 - [x] Project (grid)
 - [ ] Board (columns)
 - [ ] Special, 2-column, form
