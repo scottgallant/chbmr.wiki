@@ -1,8 +1,8 @@
 *Home*
 - [x] Partner Logos
 - [x] Footer
-- [ ] Hero img fade in
-- [ ] Hero img paralax
+- [x] Hero img fade in
+- [x] Hero img paralax
 - [ ] Services (retina)
 - [ ] Twitter feed (proper)
 - [ ] Twitter feed (icons)
