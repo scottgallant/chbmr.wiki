@@ -8,6 +8,7 @@
 - [ ] Twitter feed (icons)
 - [x] UPEI logo - retina
 - [ ] feature - make it editable
+- [x] favicon
 
 *Responsive*
 - [ ] Hamburger menu
