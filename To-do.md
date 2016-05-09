@@ -18,11 +18,11 @@
 - [x] List
 - [x] Head list
 - [x] Project (grid)
-- [ ] Board (columns)
+- [x] Board (columns)
 - [ ] Special, 2-column, form
 - [ ] Table (publications)
 - [ ] Contact
 
 *Other*
 - [ ] Pagination
-- [ ] Github pages dev setup
+- [x] Github pages dev setup
